@@ -6,7 +6,7 @@ High-performance Solana vanity address generator — fully **client‑side**, ac
 
 ## Try it live
 
-**[solvanity.io](https://www.solvanity.io/)** — Free forever, runs entirely in your browser.
+**[vanitysol.io](https://www.vanitysol.io/)** — Free forever, runs entirely in your browser.
 
 ## What is this?
 
@@ -61,7 +61,7 @@ MIT
 
 ## Links
 
-- Live Site: [solvanity.io](https://www.solvanity.io/)
+- Live Site: [vanitysol.io](https://www.vanitysol.io/)
 - Inspired by: [solanity](https://github.com/mcf-rocks/solanity)
 
 ## SEO Coverage
